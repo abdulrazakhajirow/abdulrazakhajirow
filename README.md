@@ -17,7 +17,7 @@ A secure ticket resale marketplace for sports and entertainment events in Saudi 
 **Tools:** Git, GitHub, VS Code, pgAdmin, Netlify
 
 ## 🌍 Languages
-Arabic · English
+Arabic · English · Somali
 
 ## 📫 Contact
 Open to junior developer roles and internships.
