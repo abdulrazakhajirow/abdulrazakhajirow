@@ -10,11 +10,11 @@ A secure ticket resale marketplace for sports and entertainment events in Saudi 
 - 25/25 automated tests, user acceptance rating 4.75/5
 
 ## 🛠️ Skills
-**Languages:** JavaScript, Python, SQL, HTML, CSS
-**Frontend:** React, Vite, Tailwind CSS
-**Backend:** Node.js, Express, REST APIs, JWT authentication
-**Databases:** PostgreSQL, Sequelize ORM
-**Tools:** Git, GitHub, VS Code, pgAdmin, Netlify
+- **Languages:** JavaScript, Python, SQL, HTML, CSS
+- **Frontend:** React, Vite, Tailwind CSS
+- **Backend:** Node.js, Express, REST APIs, JWT authentication
+- **Databases:** PostgreSQL, Sequelize ORM
+- **Tools:** Git, GitHub, VS Code, pgAdmin, Netlify
 
 ## 🌍 Languages
 Arabic · English · Somali
